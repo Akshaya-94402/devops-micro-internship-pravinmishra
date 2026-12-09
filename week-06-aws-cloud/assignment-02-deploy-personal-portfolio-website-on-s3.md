@@ -20,7 +20,7 @@ Download or clone the portfolio website template from GitHub and confirm `index.
 
 #### Screenshot 1 — File Explorer or terminal showing the template folder contents with `index.html` visible
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-03.png)
 
 ---
 
@@ -34,7 +34,7 @@ Create a globally unique S3 bucket in your chosen AWS region.
 
 #### Screenshot 2 — S3 bucket created screen showing the bucket name and region
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-04.png)
 
 ---
 
@@ -48,7 +48,7 @@ Upload the contents of the template folder (not the folder itself) so `index.htm
 
 #### Screenshot 3 — S3 bucket Objects view showing `index.html` at the top or root level
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-05.png)
 
 ---
 
@@ -62,7 +62,7 @@ Enable S3 Static Website Hosting with `index.html` as the index document and `er
 
 #### Screenshot 4 — Static website hosting enabled screen showing the Website endpoint
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-06.png)
 
 ---
 
@@ -76,7 +76,8 @@ Adjust Block Public Access settings and save a bucket policy that grants public 
 
 #### Screenshot 5 — Bucket policy page showing the policy saved successfully, with the bucket name visible
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-07.png)
+![alt text](screenshots/week-06-screenshot-08.png)
 
 ---
 
@@ -90,7 +91,8 @@ Load the site through the S3 website endpoint and confirm the homepage, images, 
 
 #### Screenshot 6 — Browser showing the live website with the S3 website endpoint visible in the address bar
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-09.png)
+![alt text](screenshots/week-06-screenshot-10.png)
 
 ---
 
@@ -104,7 +106,8 @@ Edit a small visible detail, re-upload it to S3, and confirm the change appears 
 
 #### Screenshot 7 — Before and after views, or a browser view showing the updated text
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-11.png)
+![alt text](screenshots/week-06-screenshot-12.png)
 
 ---
 # LinkedIn Post (Required)
@@ -127,13 +130,13 @@ Include the required hashtags, the credit note for your track, and the tags spec
 
 Paste your LinkedIn post URL here:
 
-`Add your URL here`
+https://www.linkedin.com/posts/akshaya-bheemanathi-8618a2423_dmibypravinmishra-aws-cloudcomputing-share-7521612815917494272-2nn1/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGtzzEkBOYmQK2WIK_NOclE5XNXW4ISP3qk
 
 ---
 
 #### Screenshot 8 — Published LinkedIn post showing your caption, live S3 website link, and portfolio screenshot
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-13.png)
 
 > **Privacy Note:** Do not expose credentials, billing details, or sensitive AWS account information.
 
@@ -149,16 +152,16 @@ Add your screenshot here.
 
 # Completion Checklist
 
-- [ ] Task 1: Template downloaded/cloned with `index.html` confirmed (Screenshot 1)
-- [ ] Task 2: Globally unique S3 bucket created (Screenshot 2)
-- [ ] Task 3: Website files uploaded with `index.html` at bucket root (Screenshot 3)
-- [ ] Task 4: Static website hosting enabled (Screenshot 4)
-- [ ] Task 5: Public-read bucket policy saved (Screenshot 5)
-- [ ] Task 6: Live website verified through the S3 website endpoint (Screenshot 6)
-- [ ] Task 7: Small update re-uploaded and verified (Screenshot 7)
-- [ ] S3 Website Endpoint URL included
-- [ ] No sensitive account information exposed
-- [ ] Linkedin post published
+- [✅] Task 1: Template downloaded/cloned with `index.html` confirmed (Screenshot 1)
+- [✅] Task 2: Globally unique S3 bucket created (Screenshot 2)
+- [✅] Task 3: Website files uploaded with `index.html` at bucket root (Screenshot 3)
+- [✅] Task 4: Static website hosting enabled (Screenshot 4)
+- [✅] Task 5: Public-read bucket policy saved (Screenshot 5)
+- [✅] Task 6: Live website verified through the S3 website endpoint (Screenshot 6)
+- [✅] Task 7: Small update re-uploaded and verified (Screenshot 7)
+- [✅] S3 Website Endpoint URL included
+- [✅] No sensitive account information exposed
+- [✅] Linkedin post published
 
 ---
 

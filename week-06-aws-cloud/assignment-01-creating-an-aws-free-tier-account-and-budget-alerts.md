@@ -80,7 +80,7 @@ Review your budget and notification settings, then create the budget.
 
 #### Screenshot 1 — AWS Budget setup page showing the budget name, budget amount, and alert thresholds
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-01.png)
 
 ### Notes
 
@@ -88,7 +88,7 @@ Answer the following in your own words:
 
 **1. Why is it important to set up budget alerts when using an AWS account?**
 
-Write your answer here.
+Budget alerts are important because AWS services can create charges when resources are left running, configured incorrectly, or used more than expected. Alerts warn me when my spending reaches a chosen percentage or amount, so I can review my resources and take action before costs become too high. They help me use AWS responsibly and avoid unexpected bills.
 
 ---
 
@@ -104,7 +104,7 @@ Go to the DMI Leaderboard, find your name, select **Share your progress**, and c
 
 #### Screenshot 2 — Published WhatsApp Status showing the automatically generated DMI Leaderboard rank and personal progress link
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-02.png)
 
 > **Privacy Note:** Make sure no private phone numbers, personal messages, or sensitive information are visible in the screenshot.
 
@@ -121,16 +121,16 @@ Add your screenshot here.
 
 # Completion Checklist
 
-- [ ] Task 1: AWS Free Tier account created and Basic Support Plan (Free) selected
-- [ ] Task 2: Logged in to the AWS Management Console
-- [ ] Task 3: Explored the AWS Console and reviewed AWS Free Tier offerings
-- [ ] Task 4: Opened the Billing Dashboard
-- [ ] Task 5: Configured a monthly Cost Budget with name, amount, and start month
-- [ ] Task 6: Configured budget alert thresholds and notification email
-- [ ] Task 7: Reviewed and created the budget, and included Screenshot 1
-- [ ] Task 7: Answered the budget alerts question
-- [ ] Task 8: Published the DMI Leaderboard message on WhatsApp Status and included Screenshot 2
-- [ ] No sensitive information exposed
+- [✅] Task 1: AWS Free Tier account created and Basic Support Plan (Free) selected
+- [✅] Task 2: Logged in to the AWS Management Console
+- [✅] Task 3: Explored the AWS Console and reviewed AWS Free Tier offerings
+- [✅] Task 4: Opened the Billing Dashboard
+- [✅] Task 5: Configured a monthly Cost Budget with name, amount, and start month
+- [✅] Task 6: Configured budget alert thresholds and notification email
+- [✅] Task 7: Reviewed and created the budget, and included Screenshot 1
+- [✅] Task 7: Answered the budget alerts question
+- [✅] Task 8: Published the DMI Leaderboard message on WhatsApp Status and included Screenshot 2
+- [✅] No sensitive information exposed
 
 ---
 

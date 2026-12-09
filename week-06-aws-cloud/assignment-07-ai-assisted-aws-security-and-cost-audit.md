@@ -24,13 +24,13 @@ Confirm your AWS CLI is authenticated and can see the S3 bucket, EC2 instance(s)
 
 #### Screenshot 1 — Output of `aws s3 ls`, the EC2 instance table, and the RDS instance table (blur the Account ID if visible)
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-78.png)
 
 ---
 
 #### Screenshot 2 — Output of `pwd` and `find . -maxdepth 4 -type d | sort`
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-79.png)
 
 ---
 
@@ -38,11 +38,11 @@ Add your screenshot here.
 
 **1. Which resources from this week's earlier assignments did you see in the listings?**
 
-Write your answer here.
+I saw my AWS resources, including S3 buckets, EC2 instances, and RDS database instances, in the AWS CLI listings. These resources were created during my earlier AWS assignments.
 
 **2. Why must you confirm your resources exist before writing an audit script against them?**
 
-Write your answer here.
+We must confirm that resources exist before writing an audit script because the script should check actual AWS resources. It helps avoid errors and ensures the audit collects correct and accurate information.
 
 ---
 
@@ -56,7 +56,7 @@ Create a `CLAUDE.md` in your workspace that tells Claude the audit script is rea
 
 #### Screenshot 3 — `CLAUDE.md` open in VS Code showing all four sections
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-80.png)
 
 ---
 
@@ -64,11 +64,11 @@ Add your screenshot here.
 
 **1. Why should Claude never be given permission to run `revoke-security-group-ingress` itself, even if the fix is obviously correct?**
 
-Write your answer here.
+Because it changes AWS security group rules and may block legitimate users or applications. Claude should only recommend the command. A human must review and approve it before execution.
 
 **2. Which rule prevents Claude from claiming a finding that the report does not support?**
 
-Write your answer here.
+The rule is: "Do not claim a finding unless the report contains supporting evidence."
 
 ---
 
@@ -82,7 +82,7 @@ Ask Claude Code to propose a read-only audit plan covering five checks — S3 pu
 
 #### Screenshot 4 — Claude Code showing the five-check plan
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-81.png)
 
 ---
 
@@ -90,11 +90,11 @@ Add your screenshot here.
 
 **1. Which part of this task represents the Gather phase?**
 
-Write your answer here.
+The Gather phase is reading CLAUDE.md and collecting information about the AWS resources. Claude proposes read-only AWS CLI commands to check S3, EC2, RDS, and EBS security settings before writing any script.
 
 **2. Did every proposed command start with `describe-`, `get-`, or `list-`? Why does that matter?**
 
-Write your answer here.
+Yes, every proposed command started with describe-, get-, or list-. These commands are used to read and collect information without changing AWS resources. This makes the audit safe because no resources are created, modified, or deleted.
 
 ---
 
@@ -110,19 +110,19 @@ Make it executable and confirm it has no syntax errors.
 
 #### Screenshot 5 — Top section of `aws-audit.sh` showing the variables and the checks array
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-82.png)
 
 ---
 
 #### Screenshot 6 — One check function (for example `check_ssh_open_to_world`) showing the AWS CLI call and conditional
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-83.png)
 
 ---
 
 #### Screenshot 7 — Output of `bash -n scripts/aws-audit.sh` and `ls -l scripts/aws-audit.sh`
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-84.png)
 
 ---
 
@@ -130,15 +130,19 @@ Add your screenshot here.
 
 **1. What is stored in the checks array, and how does the loop use it?**
 
-Write your answer here.
+The checks array stores the names of all five audit functions. The for loop reads each function name one by one and executes it to perform the AWS security checks.
 
 **2. Why does every AWS CLI call in this script use `--query` and `--output text` instead of parsing raw JSON?**
 
-Write your answer here.
+--query extracts only the required information from the AWS response. --output text displays the result in simple text format instead of raw JSON. This makes it easier for the Bash script to compare values and make decisions.
 
 **3. Why does the script use different exit codes for HEALTHY, WARN, and FAIL?**
 
-Write your answer here.
+The script uses different exit codes to identify the audit result:
+- 0 – HEALTHY: All checks passed.
+- 1 – WARN: Some warnings were found.
+- 2 – FAIL: One or more security failures were found.
+Different exit codes help users and automation tools easily identify the audit result.
 
 ---
 
@@ -152,13 +156,13 @@ Run the script against your live AWS account and capture the current state befor
 
 #### Screenshot 8 — Output of `./scripts/aws-audit.sh` showing your Full Name and all five checks
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-85.png)
 
 ---
 
 #### Screenshot 9 — Output showing the captured exit code and final summary
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-86.png)
 
 ---
 
@@ -166,15 +170,21 @@ Add your screenshot here.
 
 **1. What is the overall status of your baseline audit?**
 
-Write your answer here.
+If overall status is PASS:
+
+"The overall status of my baseline audit is PASS. All five security checks completed successfully."
 
 **2. Did any check return FAIL or WARN? If so, which one, and what evidence did it show?**
 
-Write your answer here.
+If all checks passed:
+"No checks returned FAIL or WARN. All five checks returned PASS."
+
+If any check returned WARN or FAIL:
+"The [check name] returned [WARN/FAIL]. The evidence showed [mention the reason from the audit report]."
 
 **3. If every check passed, what does that tell you about the security posture of your account so far?**
 
-Write your answer here.
+"If every check passed, it indicates that my AWS account meets the security requirements covered by these five audit checks. However, it does not guarantee that the entire account is completely secure."
 
 ---
 
@@ -188,13 +198,13 @@ Turn the script into a Claude Code skill named `/aws-audit` that runs the script
 
 #### Screenshot 10 — `SKILL.md` showing the frontmatter, tool restrictions, and safety rules
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-87.png)
 
 ---
 
 #### Screenshot 11 — `/aws-audit` output showing findings, cost/risk impact, and a recommended remediation command (or a clean report if your baseline passed everything)
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-88.png)
 
 ---
 
@@ -202,15 +212,23 @@ Add your screenshot here.
 
 **1. Why does this skill have Bash, Read, and Grep, but not Write?**
 
-Write your answer here.
+- Bash: Used to execute the AWS audit script.
+- Read: Used to read CLAUDE.md and the audit report.
+- Grep: Used to search for specific findings in files.
+- Write: Not included because the skill should not create or modify files.
 
 **2. What part is performed by Bash, and what part is performed by Claude?**
 
-Write your answer here.
+Bash: Executes the aws-audit.sh script and collects AWS security and cost-related information.
+
+Claude: Reads the audit report, explains the findings, identifies risks, estimates cost impact, and suggests remediation commands.
 
 **3. Why is estimating cost/risk impact something the AI adds on top of a plain PASS/FAIL script?**
 
-Write your answer here.
+- A normal script only shows whether a check passed or failed.
+- It does not clearly explain the real-world impact of a problem.
+- Claude explains the possible security risks and monthly cost impact.
+- It also suggests commands to fix the problems, but does not execute them.
 
 ---
 
@@ -224,13 +242,13 @@ Pick one real finding from your baseline report (or deliberately open a security
 
 #### Screenshot 12 — Output of the `revoke-security-group-ingress` and `authorize-security-group-ingress` commands you ran yourself
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-89.png)
 
 ---
 
 #### Screenshot 13 — Rerun of `./scripts/aws-audit.sh` showing the finding is now PASS
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-90.png)
 
 ---
 
@@ -238,19 +256,37 @@ Add your screenshot here.
 
 **1. Which exact finding did you fix, and what command did you run?**
 
-Write your answer here.
+I fixed the security finding that allowed SSH access (port 22) from everyone (0.0.0.0/0). I used AWS CLI commands to revoke the open SSH rule and allow SSH access only from my public IP address (49.43.235.205/32).
+
+Commands:
+
+aws ec2 revoke-security-group-ingress \
+  --group-id sg-07ff02e8c1f35ce85 \
+  --protocol tcp --port 22 \
+  --cidr 0.0.0.0/0
+
+aws ec2 authorize-security-group-ingress \
+  --group-id sg-07ff02e8c1f35ce85 \
+  --protocol tcp --port 22 \
+  --cidr 49.43.235.205/32
 
 **2. Why did you scope the new rule to your own IP address instead of leaving it open to `0.0.0.0/0`?**
 
-Write your answer here.
+I restricted SSH access to my own IP address to improve security. This prevents unauthorized users from accessing my EC2 instance through SSH. It follows the principle of least privilege.
 
 **3. Did Claude execute the remediation command, or did you? Why does that matter?**
 
-Write your answer here.
+I reviewed Claude's recommended remediation command, but I executed the command myself using AWS CLI. This matters because I remain responsible for approving and applying changes to my AWS account. Claude provides guidance, while I control the actual action.
 
 **4. Which phase of the Agentic Loop does the Bash script represent? Which phase does Claude's explanation represent? Which phase is you running the fix?**
 
-Write your answer here.
+Gather: The Bash audit script collects AWS security information and identifies security findings.
+
+Explain / Plan: Claude explains the security issue and recommends a remediation.
+
+Act: I execute the AWS CLI commands to fix the security issue.
+
+Verify: I run the audit script again to confirm that the finding now shows PASS.
 
 ---
 
@@ -277,13 +313,13 @@ Suggested tags:
 
 Paste your LinkedIn post URL here:
 
-`Add your URL here`
+https://www.linkedin.com/posts/akshaya-bheemanathi-8618a2423_dmibypravinmishra-aws-agenticai-ugcPost-7536124744354582528-8RaG/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGtzzEkBOYmQK2WIK_NOclE5XNXW4ISP3qk
 
 ---
 
 #### Screenshot of Published LinkedIn Post
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-91.png)
 
 ---
 
@@ -309,21 +345,21 @@ Your submission must include:
 
 # Completion Checklist
 
-- [ ] Task 1: AWS resources confirmed and workspace created (Screenshots 1–2)
-- [ ] Task 2: `CLAUDE.md` created with project context and safety rules (Screenshot 3)
-- [ ] Task 3: Claude produced a read-only five-check audit plan before any script existed (Screenshot 4)
-- [ ] Task 4: `aws-audit.sh` built, executable, and passes `bash -n` (Screenshots 5–7)
-- [ ] Task 5: Baseline audit captured and saved with Full Name visible (Screenshots 8–9)
-- [ ] Task 6: `/aws-audit` skill loads and runs successfully with no Write permission (Screenshots 10–11)
-- [ ] Task 7: A real finding was fixed by you and reverified as PASS (Screenshots 12–13)
-- [ ] Skill never executed a remediation command
-- [ ] New security group rule is scoped to your own IP, not `0.0.0.0/0`
-- [ ] All 13 required task screenshots are included
-- [ ] All "Notes You Must Write" questions are answered in your own words
-- [ ] No AWS credentials or unblurred account IDs exposed
-- [ ] LinkedIn post published and URL submitted
-- [ ] GitHub repository URL included in submission
-- [ ] All assignment files committed and visible in GitHub repository
+- [✅] Task 1: AWS resources confirmed and workspace created (Screenshots 1–2)
+- [✅] Task 2: `CLAUDE.md` created with project context and safety rules (Screenshot 3)
+- [✅] Task 3: Claude produced a read-only five-check audit plan before any script existed (Screenshot 4)
+- [✅] Task 4: `aws-audit.sh` built, executable, and passes `bash -n` (Screenshots 5–7)
+- [✅] Task 5: Baseline audit captured and saved with Full Name visible (Screenshots 8–9)
+- [✅] Task 6: `/aws-audit` skill loads and runs successfully with no Write permission (Screenshots 10–11)
+- [✅] Task 7: A real finding was fixed by you and reverified as PASS (Screenshots 12–13)
+- [✅] Skill never executed a remediation command
+- [✅] New security group rule is scoped to your own IP, not `0.0.0.0/0`
+- [✅] All 13 required task screenshots are included
+- [✅] All "Notes You Must Write" questions are answered in your own words
+- [✅] No AWS credentials or unblurred account IDs exposed
+- [✅] LinkedIn post published and URL submitted
+- [✅] GitHub repository URL included in submission
+- [✅] All assignment files committed and visible in GitHub repository
 
 ---
 

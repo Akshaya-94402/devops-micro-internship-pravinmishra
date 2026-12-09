@@ -85,8 +85,8 @@ Week 04 → Git & GitHub
 Week 05 → DevOps Lifecycle & Agile 
 [![Week 05 – Agile](./badges/week-05.svg)](./week-05-devops-lifecycle/)
 
-<!-- Week 06 → AWS Cloud -->
-<!-- [![Week 06 – AWS](./badges/week-06.svg)](./week-06-aws-cloud/) -->
+Week 06 → AWS Cloud
+[![Week 06 – AWS](./badges/week-06.svg)](./week-06-aws-cloud/)
 
 <!-- Week 07 → Azure Cloud -->
 <!-- [![Week 07 – Azure](./badges/week-07.svg)](./week-07-azure-cloud/) -->
@@ -136,7 +136,7 @@ Week 05 → DevOps Lifecycle & Agile
 | 03 | Linux & Bash for DevOps |✅Completed|✅Solved|https://www.linkedin.com/posts/akshaya-bheemanathi-8618a2423_dmibypravinmishra-devops-aws-share-7511825440085467136-PXfx/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGtzzEkBOYmQK2WIK_NOclE5XNXW4ISP3qk|https://medium.com/@akshayabheemanathi75/week-03-journey-exploring-linux-bash-scripting-and-ai-assisted-incident-triage-dmi-cohort-3-553f9cb07830|
 | 04 | Git & GitHub |✅Completed|✅Solved|https://www.linkedin.com/posts/akshaya-bheemanathi-8618a2423_dmibypravinmishra-devops-agenticai-share-7512682391895707648-o94w/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGtzzEkBOYmQK2WIK_NOclE5XNXW4ISP3qk|https://medium.com/@akshayabheemanathi75/my-devops-learning-journey-week-04-git-github-for-devops-engineers-of-the-devops-micro-36ddecd854d4|
 | 05 | DevOps Lifecycle & Agile|✅Completed|✅Solved|https://www.linkedin.com/posts/akshaya-bheemanathi-8618a2423_dmibypravinmishra-devops-jira-share-7520887390912139265-e5Ro/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGtzzEkBOYmQK2WIK_NOclE5XNXW4ISP3qk|https://medium.com/@akshayabheemanathi75/week-05-devops-lifecycle-2f3cde526725|
-| 06 | AWS Cloud | ⬜ Not Started | ⏳ Pending | — | — |
+| 06 | AWS Cloud |✅Completed|✅Solved|https://www.linkedin.com/posts/akshaya-bheemanathi-8618a2423_dmibypravinmishra-aws-agenticai-ugcPost-7536414512900530177-Gqxh/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGtzzEkBOYmQK2WIK_NOclE5XNXW4ISP3qk|https://medium.com/@akshayabheemanathi75/my-week-06-aws-cloud-ef78b1faf8aa|
 | 07 | Azure Cloud | ⬜ Not Started | ⏳ Pending | — | — |
 | 08 | Terraform | ⬜ Not Started | ⏳ Pending | — | — |
 | 09 | Ansible | ⬜ Not Started | ⏳ Pending | — | — |

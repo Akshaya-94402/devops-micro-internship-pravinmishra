@@ -20,7 +20,7 @@ Create an architecture diagram showing the custom VPC (10.0.0.0/16), the six sub
 
 #### Diagram image or link
 
-Add your diagram image or link here.
+![alt text](screenshots/week-06-screenshot-70.png)
 
 ---
 
@@ -34,13 +34,34 @@ Record the AWS Region used and list every AWS service used across networking, co
 
 **Region:**
 
-Write your answer here.
+Asia Pacific (Sydney) — ap-southeast-2
 
 ---
 
 **Services:**
 
-Write your answer here.
+AWS Services Used:
+
+Amazon VPC – Create and manage the virtual network.
+Amazon EC2 – Run Web and App servers.
+
+Amazon RDS for MySQL – Store application data.
+
+Elastic Load Balancing (Application Load Balancer) – Distribute incoming traffic.
+
+Internet Gateway – Provide internet connectivity to public subnets.
+
+NAT Gateway – Allow private instances to access the internet.
+
+Amazon Route Tables – Control network traffic routing.
+
+Amazon Security Groups – Control inbound and outbound traffic.
+
+Network ACLs – Provide subnet-level network security.
+
+Amazon Elastic IP – Provide a static public IP address.
+
+Purpose: These AWS services support a secure three-tier application architecture consisting of Web, Application, and Database tiers.
 
 ---
 
@@ -56,7 +77,9 @@ Confirm the Book Review App loads through the public ALB DNS name.
 
 Paste your public ALB DNS name here:
 
-`Add your URL here`
+```plaintext
+http://epicbook-alb-552474404.ap-southeast-2.elb.amazonaws.com
+```
 
 ---
 
@@ -70,37 +93,37 @@ Capture visual proof of every tier and load balancer.
 
 #### Web EC2
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-71.png)
 
 ---
 
 #### App EC2
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-72.png)
 
 ---
 
 #### Public ALB
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-73.png)
 
 ---
 
 #### Internal ALB
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-74.png)
 
 ---
 
 #### RDS + Replica
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-75.png)
 
 ---
 
 #### App UI proof
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-76.png)
 
 ---
 
@@ -114,19 +137,41 @@ Summarize what worked in the final deployment, the issues encountered and how ea
 
 **What worked:**
 
-Write your answer here.
+The Book Review App was deployed on an AWS EC2 Ubuntu instance. The application uses Node.js and Express, with Amazon RDS MySQL as the database. Nginx was configured as a reverse proxy to forward HTTP requests from port 80 to the application running on port 8080. PM2 was used to manage the Node.js process and enable automatic startup after server restarts
 
 ---
 
 **Issues + fixes:**
 
-Write your answer here.
+SSH connection timeout: Checked the EC2 security group, public IP, internet gateway, route table, and network ACL settings to troubleshoot connectivity.
+
+Database connectivity: Configured the RDS instance in private subnets and allowed MySQL traffic on port 3306 from the EC2 security group.
+
+Application configuration: Updated the database connection settings with the RDS endpoint, database name, username, and password.
+
+Nginx configuration: Configured Nginx to forward incoming HTTP requests to the Node.js application on port 8080 and tested the configuration.
+
+Application persistence: Used PM2 to keep the application running and configured startup persistence.
 
 ---
 
 **Tools/sources used:**
 
-Write your answer here.
+AWS Management Console – EC2, VPC, Security Groups, and RDS.
+
+Ubuntu Linux terminal – server setup and troubleshooting.
+
+Git and GitHub – source code repository.
+
+Node.js, npm, and Express – application runtime and dependencies.
+
+MySQL – database management.
+
+Nginx – reverse proxy configuration.
+
+PM2 – process management and startup persistence.
+
+Official AWS, Node.js, Nginx, and PM2 documentation.s
 
 ---
 
@@ -142,13 +187,13 @@ Publish a LinkedIn post sharing the capstone deployment, including the public AL
 
 Paste your LinkedIn post URL here:
 
-`Add your URL here`
+https://www.linkedin.com/posts/akshaya-bheemanathi-8618a2423_dmibypravinmishra-aws-devops-ugcPost-7535754484119998464-UhIC/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGtzzEkBOYmQK2WIK_NOclE5XNXW4ISP3qk
 
 ---
 
 #### Screenshot of LinkedIn post
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-77.png)
 
 ---
 
@@ -161,14 +206,14 @@ Add your screenshot here.
 
 # Completion Checklist
 
-- [ ] Task 1: Architecture diagram completed
-- [ ] Task 2: AWS Region and services documented
-- [ ] Task 3: Public ALB DNS confirmed working
-- [ ] Task 4: All six evidence screenshots captured (Web Tier, App Tier, both ALBs, RDS + replica, app UI)
-- [ ] Task 5: Deployment summary completed (what worked, issues/fixes, tools/sources)
-- [ ] LinkedIn post published and URL submitted
-- [ ] App Tier and Database Tier confirmed not publicly accessible
-- [ ] No sensitive data exposed
+- [✅] Task 1: Architecture diagram completed
+- [✅] Task 2: AWS Region and services documented
+- [✅] Task 3: Public ALB DNS confirmed working
+- [✅] Task 4: All six evidence screenshots captured (Web Tier, App Tier, both ALBs, RDS + replica, app UI)
+- [✅] Task 5: Deployment summary completed (what worked, issues/fixes, tools/sources)
+- [✅] LinkedIn post published and URL submitted
+- [✅] App Tier and Database Tier confirmed not publicly accessible
+- [✅] No sensitive data exposed
 
 ---
 

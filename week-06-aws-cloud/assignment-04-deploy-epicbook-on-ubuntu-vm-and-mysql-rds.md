@@ -20,19 +20,19 @@ Create the AWS network for the EpicBook deployment with a public subnet for the 
 
 #### Screenshot 1 — VPC details showing CIDR 10.0.0.0/16
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-22.png)
 
 ---
 
 #### Screenshot 2 — Subnets list showing the public subnet and both private database subnets with their CIDR ranges.
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-23.png)
 
 ---
 
 #### Screenshot 3 — Route table showing 0.0.0.0/0 → IGW and association with the public subnet
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-24.png)
 
 ---
 
@@ -46,13 +46,13 @@ Create security groups that allow users to access the EpicBook application while
 
 #### Screenshot 4 — EC2 security-group inbound rules showing ports and sources
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-25.png)
 
 ---
 
 #### Screenshot 5 — RDS security-group inbound rule showing MySQL 3306 allowed from the EC2 security group
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-26.png)
 
 ---
 
@@ -66,13 +66,13 @@ Launch the EC2 instance that will host the EpicBook application and connect to i
 
 #### Screenshot 6 — EC2 instance summary showing the public IPv4 address, subnet, and security group
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-27.png)
 
 ---
 
 #### Screenshot 7 — Terminal showing a successful SSH login with the `ubuntu@...` prompt
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-28.png)
 
 ---
 
@@ -86,19 +86,19 @@ Prepare Ubuntu to download and run EpicBook, receive HTTP traffic, and connect t
 
 #### Screenshot 8 — Output of `node -v` and `npm -v`
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-29.png)
 
 ---
 
 #### Screenshot 9 — Output of `systemctl status nginx`
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-30.png)
 
 ---
 
 #### Screenshot 10 — Output of `mysql --version`
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-31.png)
 
 ---
 
@@ -112,13 +112,13 @@ Launch a private MySQL database accessible only from the application EC2 securit
 
 #### Screenshot 11 — RDS instance summary showing Publicly accessible: No
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-32.png)
 
 ---
 
 #### Screenshot 12 — Connectivity & security section showing the VPC and attached security group
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-33.png)
 
 ---
 
@@ -132,7 +132,7 @@ Download EpicBook and populate bookstore with the schema, authors, and books req
 
 #### Screenshot 13 — Terminal showing successful `SHOW TABLES;` output with tables listed
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-34.png)
 
 ---
 
@@ -146,19 +146,19 @@ Run EpicBook on port 8080 and connect its Sequelize models to bookstore in RDS.
 
 #### Screenshot 14 — Terminal showing the repository cloned and the `ls` output
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-35.png)
 
 ---
 
 #### Screenshot 15 — Terminal showing EpicBook running, or ss -tulpn output showing port 8080 listening
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-36.png)
 
 ---
 
 #### Screenshot 16 — `curl` output proving the backend responds; a 200, 301, or 404 response is acceptable if the service responds
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-37.png)
 
 ---
 
@@ -172,13 +172,13 @@ Expose EpicBook through Nginx on port 80 and keep its Node.js process running af
 
 #### Screenshot 17 — `nginx -t` success output
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-38.png)
 
 ---
 
 #### Screenshot 18 — Nginx configuration snippet showing location / forwarding requests to http://127.0.0.1:8080
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-39.png)
 
 ---
 
@@ -192,19 +192,19 @@ Verify the public application and its use of the imported RDS data.
 
 #### Screenshot 19 — Browser showing the EpicBook application loaded with the public IP visible
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-40.png)
 
 ---
 
 #### Screenshot 20 — Terminal showing a successful HTTP request to EpicBook through the public Nginx endpoint using curl -i http://<EC2_PUBLIC_IP>/
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-41.png)
 
 ---
 
 #### Screenshot 21 — Terminal showing the successful database connectivity test using `SELECT 1;` or similar
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-42.png)
 
 ---
 
@@ -232,13 +232,13 @@ Add the credit note for your track, replace `YOUR-GITHUB-USERNAME` with your Git
 
 Paste your LinkedIn post URL here:
 
-`Add your URL here`
+https://www.linkedin.com/posts/akshaya-bheemanathi-8618a2423_week-06-successfully-deployed-epicbook-share-7534670414078369794-Qlv5/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGtzzEkBOYmQK2WIK_NOclE5XNXW4ISP3qk
 
 ---
 
 #### Screenshot 22 — Published LinkedIn post showing your caption, application URL, and live EpicBook screenshot
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-43.png)
 
 > **Privacy Note:** Do not expose passwords, private keys, `.env` values, database credentials, or sensitive AWS account information.
 
@@ -253,17 +253,17 @@ Add your screenshot here.
 
 # Completion Checklist
 
-- [ ] Task 1: VPC, public/private subnets, IGW, and public routing created (Screenshots 1–3)
-- [ ] Task 2: Least-privilege EC2 and RDS security groups created (Screenshots 4–5)
-- [ ] Task 3: Ubuntu EC2 launched in the public subnet with SSH verified (Screenshots 6–7)
-- [ ] Task 4: Node.js, npm, Nginx, and MySQL client, Git installed (Screenshots 8–10)
-- [ ] Task 5: Private MySQL RDS created with no public access (Screenshots 11–12)
-- [ ] Task 6: Database initialized from the SQL dump (Screenshot 13)
-- [ ] Task 7: Backend deployed and responding on port 8080 (Screenshots 14–16)
-- [ ] Task 8: Nginx proxying requests to EpicBook, with PM2 persistence. (Screenshots 17–18)
-- [ ] Task 9: Frontend, backend, and RDS verified end to end (Screenshots 19–21)
-- [ ] No sensitive data exposed
-- [ ] LinedIn post published
+- [✅] Task 1: VPC, public/private subnets, IGW, and public routing created (Screenshots 1–3)
+- [✅] Task 2: Least-privilege EC2 and RDS security groups created (Screenshots 4–5)
+- [✅] Task 3: Ubuntu EC2 launched in the public subnet with SSH verified (Screenshots 6–7)
+- [✅] Task 4: Node.js, npm, Nginx, and MySQL client, Git installed (Screenshots 8–10)
+- [✅] Task 5: Private MySQL RDS created with no public access (Screenshots 11–12)
+- [✅] Task 6: Database initialized from the SQL dump (Screenshot 13)
+- [✅] Task 7: Backend deployed and responding on port 8080 (Screenshots 14–16)
+- [✅] Task 8: Nginx proxying requests to EpicBook, with PM2 persistence. (Screenshots 17–18)
+- [✅] Task 9: Frontend, backend, and RDS verified end to end (Screenshots 19–21)
+- [✅] No sensitive data exposed
+- [✅] LinedIn post published
 
 ---
 

@@ -20,7 +20,7 @@ Launch an Ubuntu EC2 instance named `Mini-Finance-Web-EC2` in a public subnet wi
 
 #### Screenshot 1 — EC2 instance details showing the instance name, Running state, passed status checks, and public IPv4 address
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-14.png)
 
 ---
 
@@ -34,7 +34,7 @@ Configure the attached security group to allow SSH on port 22 from your IP addre
 
 #### Screenshot 2 — Attached security group’s inbound rules showing SSH on port 22 restricted to your IP address and HTTP on port 80 allowed from 0.0.0.0/0
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-15.png)
 
 ---
 
@@ -48,7 +48,7 @@ Connect to your Ubuntu EC2 instance using SSH and confirm that you are logged in
 
 #### Screenshot 3 — Terminal showing a successful SSH connection to the EC2 instance, with the Ubuntu user prompt visible
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-16.png)
 
 ---
 
@@ -62,7 +62,7 @@ Install Nginx and Git. Start Nginx, enable it to start after reboot, and verify 
 
 #### Screenshot 4 — Terminal showing Nginx is active and enabled, the installed Nginx and Git versions, and a successful local HTTP response
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-17.png)
 
 ---
 
@@ -76,7 +76,7 @@ Clone `https://github.com/pravinmishraaws/mini_finance.git` into your home direc
 
 #### Screenshot 5 — Terminal showing the successful repository clone and the website files listed inside ~/mini_finance
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-18.png)
 
 ---
 
@@ -90,7 +90,7 @@ Replace the default content in `/var/www/html/` with the Mini Finance website fi
 
 #### Screenshot 6 — Terminal showing the output of `ls -la /var/www/html/`, with the deployed website files, ownership, and permissions visible
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-19.png)
 
 ---
 
@@ -104,7 +104,7 @@ Verify the Nginx configuration, restart the service, and test the website locall
 
 #### Screenshot 7 — Browser showing the Mini Finance website loaded successfully, with the EC2 public IP URL visible in the address bar
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-20.png)
 
 ---
 
@@ -112,7 +112,7 @@ Add your screenshot here.
 
 Paste your complete website URL using the format `http://<EC2_PUBLIC_IP>`:
 
-`Add your URL here`
+http://13.239.1.127
 
 ---
 
@@ -139,13 +139,13 @@ Add the credit note for your track, replace `YOUR-GITHUB-USERNAME` with your Git
 
 Paste your LinkedIn post URL here:
 
-`Add your URL here`
+https://www.linkedin.com/posts/akshaya-bheemanathi-8618a2423_dmibypravinmishra-aws-devops-ugcPost-7522294149199601665-NsHp/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGtzzEkBOYmQK2WIK_NOclE5XNXW4ISP3qk
 
 ---
 
 #### Screenshot 8 — Published LinkedIn post showing your caption, website URL, and live Mini Finance website screenshot
 
-Add your screenshot here.
+![alt text](screenshots/week-06-screenshot-21.png)
 
 ---
 
@@ -162,18 +162,18 @@ Add your screenshot here.
 
 # Completion Checklist
 
-- [ ] Task 1: Ubuntu EC2 instance launched in a public subnet with a public IPv4 address and passed status checks (Screenshot 1)
-- [ ] Task 2: SSH allowed from my IP only and HTTP allowed publicly (Screenshot 2)
-- [ ] Task 3: Connected to the Ubuntu instance through SSH (Screenshot 3)
-- [ ] Task 4: Nginx and Git installed, Nginx active and enabled, and local HTTP response verified (Screenshot 4)
-- [ ] Task 5: Mini Finance repository cloned and website files inspected (Screenshot 5)
-- [ ] Task 6: Website files copied to `/var/www/html/` with ownership and permissions configured (Screenshot 6)
-- [ ] Task 7: Nginx configuration checked and live Mini Finance website verified (Screenshot 7)
-- [ ] Complete EC2 Public IP URL included
-- [ ] LinkedIn post published with my website screenshot, website URL, and caption written in my own words
-- [ ] Required hashtags, track credit note, and tags included
-- [ ] LinkedIn Post URL and LinkedIn Screenshot 1 included
-- [ ] No sensitive information exposed
+- [✅] Task 1: Ubuntu EC2 instance launched in a public subnet with a public IPv4 address and passed status checks (Screenshot 1)
+- [✅] Task 2: SSH allowed from my IP only and HTTP allowed publicly (Screenshot 2)
+- [✅] Task 3: Connected to the Ubuntu instance through SSH (Screenshot 3)
+- [✅] Task 4: Nginx and Git installed, Nginx active and enabled, and local HTTP response verified (Screenshot 4)
+- [✅] Task 5: Mini Finance repository cloned and website files inspected (Screenshot 5)
+- [✅] Task 6: Website files copied to `/var/www/html/` with ownership and permissions configured (Screenshot 6)
+- [✅] Task 7: Nginx configuration checked and live Mini Finance website verified (Screenshot 7)
+- [✅] Complete EC2 Public IP URL included
+- [✅] LinkedIn post published with my website screenshot, website URL, and caption written in my own words
+- [✅] Required hashtags, track credit note, and tags included
+- [✅] LinkedIn Post URL and LinkedIn Screenshot 1 included
+- [✅] No sensitive information exposed
 
 ---
 
